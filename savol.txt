@@ -1,0 +1,100 @@
+JavaScript nima?
+Javob: JavaScript veb-sahifalarga interaktivlik qo'shadigan dasturlash tili bo'lib, brauzerda ishlaydi va HTML va CSS bilan birga ishlatiladi.
+JavaScript kodini HTML sahifaga qanday qo'shish mumkin?
+Javob: <script> tegidan foydalanib, ichki yoki tashqi fayl sifatida (src atributi bilan).
+JavaScriptda o'zgaruvchi (variable) qanday e'lon qilinadi?
+Javob: var, let yoki const kalit so'zlari bilan, masalan: let ism = "Ali";.
+var, let va const o'rtasidagi farq nima?
+Javob: var funksiya yoki global scope, qayta e'lon qilish mumkin; let block scope, qayta e'lon qilinmaydi; const doimiy, qiymati o'zgartirilmaydi.
+JavaScriptda ma'lumot turlari (data types) qanday?
+Javob: Primitive: number, string, boolean, undefined, null, symbol, bigint; va Object.
+number turi misoli bering.
+Javob: let yosh = 25;
+string turi qanday yoziladi?
+Javob: Bir tirnoq, ikki tirnoq yoki backtick ichida, masalan: "Salom" yoki 'Dunyo'.
+boolean qiymatlari qanday?
+Javob: true va false.
+undefined va null farqi nima?
+Javob: undefined - o'zgaruvchi e'lon qilingan lekin qiymat berilmagan; null - qasddan bo'sh qiymat.
+console.log() nima qiladi?
+Javob: Konsolga xabar chiqaradi, debug uchun ishlatiladi.
+JavaScriptda izoh (comment) qanday yoziladi?
+Javob: Bir qatorlik: //, ko'p qatorlik: /* ... */.
++ operatori string bilan ishlatilsa nima bo'ladi?
+Javob: Stringlarni birlashtiradi (concatenation), masalan: "Salom" + " dunyo" = "Salom dunyo".
+== va === farqi nima?
+Javob: == qiymatni taqqoslaydi (type coercion bilan), === qiymat va turini taqqoslaydi.
+if else bayonoti qanday ishlaydi?
+Javob: Shart tekshirib, true bo'lsa bir kod, false bo'lsa boshqa kodni bajaradi.
+switch case nima uchun ishlatiladi?
+Javob: Bir o'zgaruvchini bir nechta qiymat bilan taqqoslash uchun.
+for loop sintaksisi qanday?
+Javob: for (let i = 0; i < 10; i++) { ... }
+while loop farqi nima?
+Javob: Shart oldindan tekshiriladi, for'dan farqli ravishda.
+Array nima?
+Javob: Elementlar ro'yxati, let arr = [1, 2, 3];
+Arrayga element qo'shish uchun qaysi metod?
+Javob: push() - oxiriga, unshift() - boshiga.
+Arraydan element o'chirish uchun?
+Javob: pop() - oxiridan, shift() - boshidan.
+Object nima?
+Javob: Kalit-qiymat juftliklari, let obj = {ism: "Ali", yosh: 25};
+Objectga xususiyat qo'shish qanday?
+Javob: obj.yangi = "qiymat"; yoki obj["yangi"] = "qiymat";
+Function qanday e'lon qilinadi?
+Javob: function salom() { return "Salom"; }
+Arrow function sintaksisi?
+Javob: const salom = () => "Salom";
+return nima qiladi?
+Javob: Funksiyadan qiymat qaytaradi.
+Alert() nima?
+Javob: Brauzerda oyna chiqarib xabar ko'rsatadi.
+Prompt() farqi?
+Javob: Foydalanuvchidan input oladi.
+Confirm() nima?
+Javob: OK/Cancel tugmasi bilan tasdiq so'raydi.
+parseInt() va parseFloat() farqi?
+Javob: parseInt butun son, parseFloat o'nlik son qaytaradi.
+Math.random() nima qiladi?
+Javob: 0 va 1 orasida tasodifiy son hosil qiladi.
+String uzunligi qanday topiladi?
+Javob: .length xususiyati bilan.
+toUpperCase() va toLowerCase()?
+Javob: Katta va kichik harflarga o'tkazadi.
+Array uzunligi?
+Javob: arr.length
+indexOf() metodi nima?
+Javob: Element indeksini topadi, topilmasa -1.
+slice() array uchun nima qiladi?
+Javob: Qismini kesib oladi.
+splice() farqi?
+Javob: Element qo'shadi/o'chiradi va o'zgartiradi.
+forEach() metodi?
+Javob: Array elementlari bo'ylab iteratsiya qiladi.
+map() farqi?
+Javob: Yangi array qaytaradi, har bir elementni o'zgartirib.
+filter() nima?
+Javob: Shartga mos elementlardan yangi array hosil qiladi.
+DOM nima?
+Javob: Document Object Model - HTMLni JavaScript orqali boshqarish.
+getElementById() qanday ishlaydi?
+Javob: ID bo'yicha element topadi.
+querySelector() farqi?
+Javob: CSS selektor bilan topadi.
+addEventListener() nima?
+Javob: Elementga hodisa (event) qo'shadi, masalan click.
+Event object nima?
+Javob: Hodisa haqida ma'lumot beradi.
+preventDefault() nima qiladi?
+Javob: Standart hodisani oldini oladi (masalan, link bosilishini).
+this kalit so'zi nima?
+Javob: Joriy ob'ektga ishora qiladi, kontekstga bog'liq.
+Hoisting nima?
+Javob: E'lonlarni scope yuqoriga ko'tarish.
+Strict mode qanday yoqiladi?
+Javob: "use strict"; bilan.
+NaN nima?
+Javob: Not a Number - son emasligini bildiradi.
+typeof operatori nima qiladi?
+Javob: O'zgaruvchi turini qaytaradi, masalan typeof "salom" // "string".

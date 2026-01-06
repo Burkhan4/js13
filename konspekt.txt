@@ -1,0 +1,64 @@
+1. Stack (Stek) xotirasi
+
+Xususiyatlari:
+Tez ishlaydi (fast access), chunki xotira ketma-ket joylashgan.
+Avtomatik boshqariladi: funksiya chaqirilganda ajratiladi, funksiya tugaganda avtomatik bo‘shatiladi (LIFO – Last In First Out).
+Hajmi cheklangan (odatda bir necha MB, OS tomonidan belgilangan).
+Thread-safe (har bir threadning o‘z steki bor).
+
+Nimalar saqlanadi:
+Mahalliy o‘zgaruvchilar (local variables): int, float, pointerlar va boshqa kichik ma'lumotlar.
+Funksiya parametrlar.
+Funksiya chaqiruvlari (call stack): return address, old frame pointer.
+
+Afzalliklari:
+Tez ajratish va bo‘shatish.
+Xotira fragmentatsiyasi yo‘q.
+Avtomatik tozalash (no memory leaks xavfi kam).
+
+Kamchiliklari:
+Hajmi cheklangan  Stack Overflow xatoligi (rekursiya chuqur bo‘lsa).
+Katta ma'lumotlar uchun mos emas.
+
+
+2. Heap (Uym) xotirasi
+
+Xususiyatlari:
+Hajmi katta (RAM chegara bilan, virtual memory bilan kengaytirilishi mumkin).
+Qo‘lda boshqariladi: dasturchi ajratadi (new/malloc) va bo‘shatadi (delete/free).
+Tartibsiz joylashgan  fragmentatsiya bo‘lishi mumkin.
+Global kirish imkoniyati bor (barcha threadlar uchun umumiy).
+
+Nimalar saqlanadi:
+Dinamik ajratilgan o‘zgaruvchilar: massivlar, obyektlar, stringlar (hajmi runtime’da aniqlansa).
+Katta hajmdagi ma'lumotlar (large arrays, dynamic structures: linked lists, trees).
+
+Afzalliklari:
+Hajmi deyarli cheksiz (RAM + virtual memory).
+Ma'lumotlar umri funksiya tugashidan uzoq bo‘lishi mumkin.
+Moslashuvchanlik yuqori.
+
+Kamchiliklari:
+Sekinroq (ajratish va qidirish vaqti ko‘p).
+Memory leak xavfi (bo‘shatishni unutsa).
+Fragmentatsiya (xotira bo‘shab qolsa ham katta blok ajratolmaslik).
+Garbage collection (ba'zi tillarda avto) yoki qo‘lda tozalash kerak.
+
+XususiyatStackHeapAjratish usuliAvtomatik (funksiya chaqiruvda)Qo‘lda (new/malloc)Bo‘shatishAvtomatik (funksiya tugaganda)Qo‘lda (delete/free) yoki GCTezlikJuda tezSekinroqHajmiCheklangan (MB)Katta (GB gacha)FragmentatsiyaYo‘qBorXavfsizlikYuqori (avto tozalash)Past (leak, dangling pointer)FoydalanishLocal variables, paramsDynamic objects, large dataXato turlariStack OverflowMemory Leak, Dangling Pointer
+3. Misollar (C++ misolida)
+
+Stack:C++void func() {
+    int x = 10;  // Stackda ajratiladi
+    int arr[100]; // Stackda (agar katta bo‘lsa overflow)
+}
+Heap:C++void func() {
+    int* ptr = new int(10);  // Heapda
+    int* arr = new int[1000]; // Katta massiv heapda
+    delete ptr;  // Bo‘shatish shart!
+    delete[] arr;
+}
+
+4. Qachon qaysisini ishlatish kerak?
+
+Kichik, qisqa umrli ma'lumotlar  Stack (tez va xavfsiz).
+Katta, uzoq umrli yoki runtime’da hajmi o‘zgaruvchan ma'lumotlar  Heap (moslashuvchan).
